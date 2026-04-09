@@ -1,0 +1,5 @@
+{
+  "name": "Modern Full-Stack Portfolio",
+  "description": "A professional one-page developer portfolio with a React frontend and an Express/MongoDB backend, featuring dark mode, smooth scrolling, and dynamic project loading.",
+  "requestFramePermissions": []
+}
